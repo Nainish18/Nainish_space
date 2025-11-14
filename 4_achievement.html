@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achievements</title>
+    <link rel="stylesheet" href="project.css">
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/4387/4387887.png">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <a href="#" class="logo">Personal Portfolio Website</a>
+                <div class="nav-links">
+                    <a href="1_home.html" target="_blank">About Me</a>
+                    <a href="2_skill.html" target="_blank">Skills</a>
+                    <a href="3_projects.html" target="_blank">Projects</a>
+                    <a href="4_achievement.html" target="_blank">Achievements</a>
+                    <a href="5_contact.html" target="_blank">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="achievements">
+            <h2 class="section-title">Achievements & Recognition</h2>
+            <div class="achievements-list">
+                <!-- Achievement 1 -->
+                <div class="card achievement-card">
+                    <span class="achievement-icon">&#127941;</span>
+                    <div>
+                        <p class="achievement-title">Top 1% in Entrance Exam</p>
+                        <p class="achievement-desc">Secured 99.5 percentile in JEE Main 2025, achieving an All India Rank (AIR) of 7,403 among over a million candidates.
+                            <br><b>-→</b>Cleared JEE Advanced 2025 with an All India Rank (AIR) of 9,981.
+                </div>
+                <!-- Achievement 2 -->
+                <div class="card achievement-card">
+                    <span class="achievement-icon">&#127891;</span>
+                    <div>
+                        <p class="achievement-title">Good Grade in First Semester Core Programming Course</p>
+                        <p class="achievement-desc">Achieved excellent marks in the foundational C/C++ programming module in semester 1 till now.</p>
+                    </div>
+                </div>
+                <!-- Achievement 3 -->
+                <div class="card achievement-card">
+                    <span class="achievement-icon">&#127942;</span>
+                    <div>
+                        <p class="achievement-title">Boards Achievements</p>
+                        <p class="achievement-desc">Got 93.8% in 10th class and 92.2% in 12th class in CBSE board.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="current-year"></span> Nainish. All rights reserved. Built with simple HTML and CSS.</p>
+        </div>
+    </footer>
+
+    
+    <script>
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+
+</body>
+</html>

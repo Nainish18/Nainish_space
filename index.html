@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <link rel="stylesheet" href="project.css">
+    <link rel="icon" type="image/png" href="https://toppng.com/uploads/preview/blue-home-page-icon-png-icon-png-button-home-11563017221o3yywd2nlp.png">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <a href="#" class="logo">Personal Portfolio Website</a>
+                <div class="nav-links">
+                    <a href="1_home.html" target="_blank">About Me</a>
+                    <a href="2_skill.html" target="_blank">Skills</a>
+                    <a href="3_projects.html" target="_blank">Projects</a>
+                    <a href="4_achievement.html" target="_blank">Achievements</a>
+                    <a href="5_contact.html" target="_blank">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+  
+    <header id="about" class="hero">
+        <div class="container">
+           
+            <img src="Profile photo.png" alt="Error in loading image"
+                 class="profile-pic">
+            <h1 class="hero-title">Heyyy I'm Nainish</h1>
+            <p class="hero-subtitle">First Year <b>B.Tech</b> Student of DTU | <b>COMPUTER SCIENCE BRANCH</b> </p>
+            <p class="hero-description">
+                Hello and welcome! This space is a small reflection of my big ambitions engineering, coding, creativity, and real-world impact. Whether it’s solving problems with C/C++, designing webpages, or supporting communities with SelflessSeva, I’m always curious and always learning. Feel free to explore and discover my world! <br> I appreciate your time in learning more about me and my work.
+
+
+            </p>
+        </div>
+    </header>
+
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="current-year"></span> Nainish. All rights reserved. Built with simple HTML and CSS.</p>
+        </div>
+    </footer>
+
+    <script>
+        
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
